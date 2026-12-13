@@ -18,4 +18,4 @@ Suggested parameters for testing:
 Epochs: `20`  
 Neurons: `64 `  
 Minibatch size: `20`  
-Learning Rate: `.01`   
+Data directory : `data`
