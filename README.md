@@ -2,3 +2,16 @@ Parker Tennier
 Nick Guevara  
 CS 381 - Project 5  
 12/12/2026  
+
+To build the program:  
+`make`  
+
+To run the program:  
+`./cnn`
+
+Suggested parameters for testing:
+ 
+Epochs: `20` 
+Neurons: `64 ` 
+Minibatch size: `20`  
+Learning Rate: `.01`  
