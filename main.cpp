@@ -417,11 +417,11 @@ int main() {
     try {
         std::cout << "MNIST CNN Classifier\n";
         const int epochs = parsePositiveInt(
-            readInput("Number of epochs: ").c_str(), "epochs");
+            readInput("Number of epochs, e: ").c_str(), "epochs");
         const int hiddenCount = parsePositiveInt(
-            readInput("Number of hidden-layer neurons: ").c_str(), "hidden_neurons");
+            readInput("Number of hidden-layer neurons, k: ").c_str(), "hidden_neurons");
         const int batchSize = parsePositiveInt(
-            readInput("Minibatch size: ").c_str(), "minibatch_size");
+            readInput("Minibatch size, m: ").c_str(), "minibatch_size");
         std::string directoryText = readInput("Data directory (blank for current directory): ");
         if (directoryText.empty()) {
             directoryText = ".";
