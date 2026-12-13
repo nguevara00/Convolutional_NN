@@ -6,14 +6,16 @@ CS 381 - Project 5
 This project implements a convolutional neural network in C++ that classifies handwritten digits from MNIST images using fixed convolution filters and a trained fully connected network.
 
 To build the program:  
-`make`  
+`make clean`  
+`make`
 
+A pre-compiled executable is provided for convenience.
 To run the program:  
 `./cnn`
 
 Suggested parameters for testing:
  
-Epochs: `20` 
-Neurons: `64 ` 
+Epochs: `20`  
+Neurons: `64 `  
 Minibatch size: `20`  
-Learning Rate: `.01`  
+Learning Rate: `.01`   
